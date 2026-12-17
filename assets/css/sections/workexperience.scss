@@ -1,12 +1,12 @@
 @import "../common/variable";
 
 // ─── Color aliases ───────────────────────────────────────────────────────────
-$we-accent:   #004AC6;
+$we-accent:   #3b82f6;
 $we-orange:   #fd3f00;
-$we-surface:  rgba(255, 255, 255, 0.06);
-$we-border:   rgba(255, 255, 255, 0.1);
-$we-text:     #b5c3d6;
-$we-white:    #ffffff;
+$we-surface:  #111114;
+$we-border:   rgba(255, 255, 255, 0.08);
+$we-text:     #a1a1aa;
+$we-white:    #f4f4f5;
 
 // ─── Section wrapper ─────────────────────────────────────────────────────────
 .work-experience {
@@ -21,11 +21,9 @@ $we-white:    #ffffff;
     &__title {
         font-size: 32px;
         font-weight: 700;
+        letter-spacing: -0.02em;
         margin: 0 0 10px;
-        background: linear-gradient(135deg, $we-white 30%, $we-accent);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+        color: $we-white;
 
         @include Responsive(MOBILE) {
             font-size: 26px;

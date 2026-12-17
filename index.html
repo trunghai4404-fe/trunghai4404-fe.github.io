@@ -4,269 +4,382 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trung Hải</title>
+    <title>Lê Hồng Trung Hải — Frontend Developer (React, Next.js, TypeScript)</title>
+    <meta name="description"
+        content="Frontend Developer specializing in multi-tenant B2B SaaS, Next.js, React, TypeScript, SSR/SEO, and full-stack ASP.NET Core &amp; IoT systems.">
+    <link rel="canonical" href="https://trunghai4404-fe.github.io/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trunghai4404-fe.github.io/">
+    <meta property="og:title" content="Lê Hồng Trung Hải — Frontend Developer">
+    <meta property="og:description"
+        content="Building scalable B2B SaaS portals, SSR e-commerce storefronts, and real-time .NET/IoT systems.">
+    <meta property="og:image" content="https://trunghai4404-fe.github.io/assets/images/avt-opt.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lê Hồng Trung Hải — Frontend Developer">
+    <meta name="twitter:description"
+        content="Frontend Developer specializing in Next.js, React, TypeScript, Multi-Tenant SaaS, and ASP.NET Core.">
+    <meta name="twitter:image" content="https://trunghai4404-fe.github.io/assets/images/avt-opt.jpg">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/styles.css">
-    <link rel="icon" type="image/png" href="favicon.ico">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lê Hồng Trung Hải",
+      "jobTitle": "Frontend Developer",
+      "url": "https://trunghai4404-fe.github.io/",
+      "email": "mailto:trunghai4404@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ho Chi Minh City",
+        "addressCountry": "VN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Ho Chi Minh City University of Technology (HUTECH)"
+      },
+      "sameAs": [
+        "https://github.com/trunghai4404-fe",
+        "https://www.linkedin.com/in/le-hong-trung-hai/"
+      ],
+      "knowsAbout": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Multi-Tenant SaaS",
+        "Tailwind CSS",
+        "ASP.NET Core",
+        "PostgreSQL"
+      ]
+    }
+    </script>
 </head>
 
 <body>
     <header class="site-header" id="site-header">
-        <nav class="site-header__nav">
-            <ul class="site-header__nav-list">
-                <li class="site-header__nav-item active"><a href="#introduce">Introduce</a></li>
-                <li class="site-header__nav-item"><a href="#technical-skills">Technical Skills</a></li>
-                <li class="site-header__nav-item"><a href="#work-experience">Work Experience</a></li>
-                <li class="site-header__nav-item"><a href="#projects">Projects</a></li>
-            </ul>
+        <div class="site-header__inner">
+            <a href="#introduce" class="site-header__brand">Le Hong Trung Hai<span
+                    class="site-header__brand-dot">.</span></a>
+
+            <nav class="site-header__nav" aria-label="Primary navigation">
+                <ul class="site-header__nav-list">
+                    <li><a class="site-header__nav-link active" href="#introduce">Home</a></li>
+                    <li><a class="site-header__nav-link" href="#work-experience">Experience</a></li>
+                    <li><a class="site-header__nav-link" href="#projects">Projects</a></li>
+                    <li><a class="site-header__nav-link" href="#technical-skills">Skills</a></li>
+                    <li><a class="site-header__nav-link" href="#about">About</a></li>
+                    <li><a class="site-header__nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <a class="site-header__resume" href="./assets/cv/LeHongTrungHai_FrontendDeveloper.pdf" target="_blank"
+                    rel="noopener noreferrer">
+                    Resume <span aria-hidden="true">&#8599;</span>
+                </a>
+                <button class="site-header__menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false"
+                    aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+            <a class="mobile-nav__link" href="#introduce">Home</a>
+            <a class="mobile-nav__link" href="#work-experience">Experience</a>
+            <a class="mobile-nav__link" href="#projects">Projects</a>
+            <a class="mobile-nav__link" href="#technical-skills">Skills</a>
+            <a class="mobile-nav__link" href="#about">About</a>
+            <a class="mobile-nav__link" href="#contact">Contact</a>
+            <a class="mobile-nav__resume" href="./assets/cv/LeHongTrungHai_FrontendDeveloper.pdf" target="_blank"
+                rel="noopener noreferrer">Download CV &#8599;</a>
         </nav>
     </header>
+
     <main class="main-bg">
-        <div id="bg"></div>
+        <div id="bg" aria-hidden="true">
+            <div class="bg-ambient"></div>
+            <div class="bg-grid"></div>
+        </div>
+
+        <!-- HERO -->
         <section id="introduce" class="introduce-hero container-section padding-section">
-            <div class="introduce-cont">
-                <div class="introduce-info">
-                    <div class="introduce-info__avatar">
-                        <img src="./assets/images/avt.jpg" alt="my avatar">
+            <div class="hero-grid">
+                <div class="hero-main">
+                    <div class="hero-badge">
+                        <span class="hero-badge__dot" aria-hidden="true"></span>
+                        Open to Frontend &amp; Full-Stack Opportunities
                     </div>
-                    <div class="introduce-info__cv">
-                        <a href="#">My CV</a>
-                    </div>
-                    <div class="introduce-info__socials">
-                        <a class="introduce-info__social-item" target="_blank"
-                            href="https://www.facebook.com/trunghai.04/">
-                            <div class="icon-wrapper">
-                                <img src="./assets/icons/fb.png" alt="facebook">
-                            </div>
+                    <p class="hero-eyebrow">Lê Hồng Trung Hải &middot; Frontend Developer (React, Next.js, TypeScript)
+                    </p>
+                    <h1 class="hero-title">Building scalable B2B SaaS and high-performance web applications.</h1>
+                    <p class="hero-description">
+                        Frontend Developer with production experience at Mebisoft building multi-tenant B2B SaaS
+                        portals,
+                        SSR e-commerce storefronts, and reusable UI systems&mdash;complemented by full-stack capability
+                        across ASP.NET Core and real-time IoT systems.
+                    </p>
 
+                    <div class="hero-ctas">
+                        <a class="btn-primary" href="./assets/cv/LeHongTrungHai_FrontendDeveloper.pdf" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download CV
                         </a>
-                        <a class="introduce-info__social-item" target="_blank"
-                            href="https://www.linkedin.com/in/le-hong-trung-hai/">
-                            <div class="icon-wrapper">
-                                <img src="./assets/icons/linkein.png" alt="linkedin">
-                            </div>
+                        <a class="btn-secondary" href="#projects">View Case Studies</a>
+                    </div>
 
+                    <div class="hero-socials">
+                        <a class="hero-social-link" target="_blank" rel="noopener noreferrer"
+                            href="https://github.com/trunghai4404-fe" aria-label="GitHub profile (opens in new tab)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            <span>GitHub</span>
                         </a>
-                        <a class="introduce-info__social-item" target="_blank"
-                            href="https://github.com/trunghai4404-fe">
-                            <div class="icon-wrapper">
-                                <img src="./assets/icons/github.png" alt="github">
-                            </div>
-
+                        <a class="hero-social-link" target="_blank" rel="noopener noreferrer"
+                            href="https://www.linkedin.com/in/le-hong-trung-hai/"
+                            aria-label="LinkedIn profile (opens in new tab)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a class="hero-social-link" href="mailto:trunghai4404@gmail.com"
+                            aria-label="Send email to trunghai4404@gmail.com">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <span>Email</span>
                         </a>
                     </div>
                 </div>
-                <div class="introduce-content">
-                    <p class="introduce-content__role">FRONTEND DEVELOPER</p>
-                    <h1 class="introduce-content__name">Lê Hồng Trung Hải</h1>
-                    <p class="introduce-content__description">Frontend Developer with experience building responsive,
-                        user-friendly web applications using HTML, CSS, and JavaScript. Skilled in modern frameworks
-                        like ReactJS and Next.js to create dynamic and scalable interfaces. Passionate about writing
-                        clean, efficient code and delivering high-quality user experiences. Always eager to learn, grow,
-                        and contribute to impactful products in a collaborative environment. </p>
-                </div>
-            </div>
-            <div class="personal-info">
-                <div class="personal-info__content">
-                    <h2 class="personal-info__title">Personal Information</h2>
-                    <div class="personal-info__list">
-                        <div class="personal-info__item">
-                            <div class="personal-info__item-icon">
-                                <img src="./assets/icons/email.png" alt="Email icon">
-                            </div>
-                            <div class="personal-info__item-desc">
-                                <span class="personal-info__item-label">Email:</span>
-                                <a href="mailto:trunghai4404@gmail.com"
-                                    class="personal-info__item-value">trunghai4404@gmail.com</a>
-                            </div>
+
+                <aside class="hero-aside" aria-label="Profile snapshot">
+                    <div class="hero-avatar-frame">
+                        <img src="./assets/images/avt-opt.jpg" alt="Lê Hồng Trung Hải portrait" width="240" height="240"
+                            decoding="async" fetchpriority="high">
+                    </div>
+                    <div class="hero-facts">
+                        <div class="hero-fact">
+                            <span class="hero-fact__label">Experience</span>
+                            <span class="hero-fact__value">Mebisoft &middot; Nov 2025 &ndash; Dec 2026</span>
                         </div>
-                        <div class="personal-info__item">
-                            <div class="personal-info__item-icon">
-                                <img src="./assets/icons/phone.png" alt="Phone icon">
-                            </div>
-                            <div class="personal-info__item-desc">
-                                <span class="personal-info__item-label">Phone:</span>
-                                <a href="tel:+84978408325" class="personal-info__item-value">
-                                    +84 978408325
-                                </a>
-                            </div>
+                        <div class="hero-fact">
+                            <span class="hero-fact__label">Core Focus</span>
+                            <span class="hero-fact__value">Multi-Tenant SaaS &middot; Next.js &middot; .NET</span>
                         </div>
-                        <div class="personal-info__item">
-                            <div class="personal-info__item-icon">
-                                <img src="./assets/icons/map.png" alt="Location icon">
-                            </div>
-                            <div class="personal-info__item-desc">
-                                <span class="personal-info__item-label">Location:</span>
-                                <span class="personal-info__item-value">Tân Bình, tp Hồ Chí Minh
-                                </span>
-                            </div>
+                        <div class="hero-fact">
+                            <span class="hero-fact__label">Location</span>
+                            <span class="hero-fact__value">Ho Chi Minh City, Vietnam</span>
                         </div>
-                        <!-- <div class="personal-info__item">
-                            <div class="personal-info__item-icon">
-                                <img src="./assets/icons/github.png" alt="Location icon">
-                            </div>
-                            <div class="personal-info__item-desc">
-                                <span class="personal-info__item-label">Github:</span>
-                                <span class="personal-info__item-value">https://github.com/trunghai4404-fe</span>
-                            </div>
-                        </div> -->
-
                     </div>
-                </div>
-                <div class="personal-info__edu">
-                    <img src="./assets/icons/edu.png" alt="education icon" class="personal-info__edu-icon">
-                    <div class="personal-info__edu-content">
-                        <h2 class="personal-info__edu-title">HUTECH University of Technology</h2>
-                        <p class="personal-info__edu-year">Year: 2022-2026</p>
-                        <p class="personal-info__edu-major">Major: Software Technology</p>
-                    </div>
-                    <div class="personal-info__edu-results">
-                        <h2 class="personal-info__edu-sub-title">ACADEMIC RESULT</h2>
-                        <p class="personal-info__edu-gpa">GPA: 3.46/4.0</p>
-                    </div>
-
-                </div>
-            </div>
-
-        </section>
-
-        <section id="technical-skills" class="technical-skills container-section padding-section ">
-            <div class="technical-skill">
-                <h2 class="technical-skill__title">Technical Arsenal</h2>
-                <div class="technical-skill__list">
-                    <div class="technical-skill__item-group">
-                        <p class="technical-skill__item">HTML5</p>
-                        <p class="technical-skill__item">JavaScript</p>
-                        <p class="technical-skill__item">TypeScript</p>
-                        <p class="technical-skill__item">ReactJs</p>
-                        <p class="technical-skill__item">NextJs</p>
-                        <p class="technical-skill__item">Axios</p>
-                    </div>
-                    <div class="divider"></div>
-                    <div class="technical-skill__item-group">
-                        <p class="technical-skill__item">CSS/SCSS</p>
-                        <p class="technical-skill__item">Tailwind Css</p>
-                        <p class="technical-skill__item">Responsive Design</p>
-                        <p class="technical-skill__item">UI/UX Principles</p>
-                        <p class="technical-skill__item">Ant Design</p>
-                        <p class="technical-skill__item">Gsap & Scroll Trigger</p>
-                    </div>
-                    <div class="divider--short"></div>
-                    <div class="technical-skill__item-group">
-                        <p class="technical-skill__item">Git / GitHub</p>
-                        <p class="technical-skill__item">Figma</p>
-                        <p class="technical-skill__item">Jira</p>
-                        <p class="technical-skill__item">Taiga</p>
-                    </div>
-                    <div class="divider"></div>
-                    <div class="technical-skill__item-group">
-                        <p class="technical-skill__item">PostgreSQL</p>
-                        <p class="technical-skill__item">RESTful APIs</p>
-                        <p class="technical-skill__item">.Net</p>
-                    </div>
-
-                </div>
+                </aside>
             </div>
         </section>
+
+        <!-- WORK EXPERIENCE -->
         <section id="work-experience" class="work-experience container-section padding-section">
             <div class="work-experience__header">
                 <h2 class="work-experience__title">Work Experience</h2>
-                <p class="work-experience__subtitle">My hands-on journey across real-world projects and personal builds.
-                </p>
+                <p class="work-experience__subtitle">Production engineering across B2B SaaS, e-commerce platforms, and
+                    full-stack IoT systems.</p>
             </div>
 
-            <div class="work-experience__tabs">
-                <button class="work-experience__tab active" data-tab="frontend">
-                    <span class="work-experience__tab-icon">&#9001;</span>
+            <div class="work-experience__tabs" role="tablist" aria-label="Experience categories">
+                <button class="work-experience__tab active" id="tab-frontend" type="button" role="tab"
+                    aria-selected="true" aria-controls="panel-frontend" data-tab="frontend">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
                     Frontend
                 </button>
-                <button class="work-experience__tab" data-tab="backend">
-                    <span class="work-experience__tab-icon">&#9002;</span>
-                    Backend
+                <button class="work-experience__tab" id="tab-backend" type="button" role="tab" aria-selected="false"
+                    aria-controls="panel-backend" data-tab="backend" tabindex="-1">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                    </svg>
+                    Backend &amp; Full-Stack
                 </button>
             </div>
 
             <!-- FRONTEND PANEL -->
-            <div class="work-experience__panel active" data-panel="frontend">
+            <div class="work-experience__panel active" id="panel-frontend" role="tabpanel"
+                aria-labelledby="tab-frontend" data-panel="frontend">
                 <div class="we-timeline">
 
                     <div class="we-timeline__item">
                         <div class="we-timeline__dot"></div>
                         <div class="we-timeline__card">
                             <div class="we-timeline__card-header">
-                                <div class="we-timeline__icon we-timeline__icon--fe">&#128187;</div>
+                                <div class="we-timeline__icon we-timeline__icon--fe" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                        <path d="M3 9h18"></path>
+                                        <path d="M9 21V9"></path>
+                                    </svg>
+                                </div>
                                 <div>
-                                    <h3 class="we-timeline__role">Frontend Developer</h3>
-                                    <p class="we-timeline__company">Real-world Projects &middot; Team Collaboration</p>
+                                    <h3 class="we-timeline__role">Multi-Tenant B2B SaaS Portal &amp; Platform Console
+                                    </h3>
+                                    <p class="we-timeline__company">Mebisoft Joint Stock Company &middot; Nov 2025
+                                        &ndash;
+                                        Dec 2026</p>
                                 </div>
                             </div>
                             <ul class="we-timeline__desc">
-                                <li>Built and maintained production-grade web applications using
-                                    <strong>ReactJS</strong>, <strong>Next.js</strong>, and <strong>TypeScript</strong>.
+                                <li>Engineered end-to-end <strong>tenant lifecycle management</strong> (listing,
+                                    onboarding, activate, suspend, close, subscriptions, audit logs) with guarded
+                                    transitions and unsaved-changes navigation warnings to prevent accidental data loss.
                                 </li>
-                                <li>Understood trade-offs between <strong>CSR</strong> (dynamic SPA with ReactJS) and
-                                    <strong>SSR / SSG</strong> (Next.js) — choosing the right strategy per route for
-                                    optimal <strong>SEO</strong> and <strong>performance</strong>.
+                                <li>Implemented <strong>Dynamic RBAC</strong> and Policy Management CRUD flows featuring
+                                    domain-grouped policy selection, per-member permission overrides, and policy-driven
+                                    sidebar navigation.</li>
+                                <li>Standardized Create/Edit workflows using shared <strong>React Hook Form +
+                                        Zod</strong>
+                                    schemas and synchronized search, filters, pagination, and active tabs with
+                                    <strong>URL
+                                        query parameters</strong> for reload-safe, shareable views.
                                 </li>
-                                <li>Worked on real-world <strong>e-commerce</strong> platforms (product listing, cart,
-                                    order flow) and <strong>CMS dashboards</strong> (CRUD tables, role-based access,
-                                    analytics).</li>
-                                <li>Styled complex UIs with <strong>CSS / SCSS</strong>, <strong>Tailwind CSS</strong>,
-                                    and <strong>Ant Design</strong>; built fully responsive layouts across all
-                                    breakpoints.</li>
-                                <li>Integrated RESTful APIs via <strong>Axios</strong>, collaborated via
-                                    <strong>Git</strong>, and tracked tasks with <strong>Figma</strong>,
-                                    <strong>Jira</strong>, and <strong>Taiga</strong>.
+                                <li>Managed server-state caching and invalidation via <strong>TanStack Query
+                                        v5</strong>,
+                                    delivered VI/EN localization (<strong>next-intl</strong>), and enforced strict
+                                    <strong>TypeScript</strong> (zero <code>any</code>) across lint and typecheck
+                                    builds.
                                 </li>
                             </ul>
                             <div class="we-timeline__tags">
+                                <span class="we-tag we-tag--next">Next.js 16</span>
+                                <span class="we-tag we-tag--react">React 19</span>
+                                <span class="we-tag we-tag--ts">TypeScript</span>
+                                <span class="we-tag">Tailwind CSS v4</span>
+                                <span class="we-tag">Radix UI</span>
+                                <span class="we-tag">TanStack Query v5</span>
+                                <span class="we-tag">React Hook Form</span>
+                                <span class="we-tag">Zod</span>
+                                <span class="we-tag">next-intl</span>
+                                <span class="we-tag">ApexCharts</span>
+                                <span class="we-tag">Leaflet</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="we-timeline__item">
+                        <div class="we-timeline__dot"></div>
+                        <div class="we-timeline__card">
+                            <div class="we-timeline__card-header">
+                                <div class="we-timeline__icon we-timeline__icon--cms" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="we-timeline__role">E-Commerce &amp; CMS Platforms (MebiFarm, Mebieco)
+                                    </h3>
+                                    <p class="we-timeline__company">Mebisoft Joint Stock Company &middot; Nov 2025
+                                        &ndash;
+                                        Dec 2026</p>
+                                </div>
+                            </div>
+                            <ul class="we-timeline__desc">
+                                <li>Built and maintained multi-platform e-commerce storefronts and Admin CMS modules
+                                    covering product catalog, cart/checkout, promotions, loyalty, and order workflows.
+                                </li>
+                                <li>Applied <strong>Server-Side Rendering (SSR)</strong>, semantic HTML, lazy-loaded
+                                    sections, and technical <strong>SEO</strong> to improve crawlability and initial
+                                    page
+                                    rendering.</li>
+                                <li>Created reusable UI primitives with <strong>Tailwind CSS</strong> and <strong>Ant
+                                        Design</strong>, while optimizing pagination and client caching via
+                                    <strong>TanStack Query</strong> to reduce redundant network requests.
+                                </li>
+                                <li>Integrated <strong>Firebase Cloud Messaging (FCM)</strong> service workers and
+                                    deeplink routing for real-time order and notification handling.</li>
+                            </ul>
+                            <div class="we-timeline__tags">
+                                <span class="we-tag we-tag--next">Next.js</span>
                                 <span class="we-tag we-tag--react">ReactJS</span>
+                                <span class="we-tag we-tag--ts">TypeScript</span>
+                                <span class="we-tag">Tailwind CSS</span>
+                                <span class="we-tag">Ant Design</span>
+                                <span class="we-tag">Redux Toolkit</span>
+                                <span class="we-tag">TanStack Query</span>
+                                <span class="we-tag">SSR / SEO</span>
+                                <span class="we-tag">FCM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="we-timeline__item">
+                        <div class="we-timeline__dot"></div>
+                        <div class="we-timeline__card">
+                            <div class="we-timeline__card-header">
+                                <div class="we-timeline__icon we-timeline__icon--design" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                        <polyline points="2 17 12 22 22 17"></polyline>
+                                        <polyline points="2 12 12 17 22 12"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="we-timeline__role">Corporate Website &amp; Internal Tools (Mebisoft, Link
+                                        Tracking)</h3>
+                                    <p class="we-timeline__company">Mebisoft Joint Stock Company &middot; Nov 2025
+                                        &ndash;
+                                        Dec 2026</p>
+                                </div>
+                            </div>
+                            <ul class="we-timeline__desc">
+                                <li>Built and maintained the <strong>Mebisoft</strong> corporate website with responsive
+                                    layouts, smooth transitions, and <strong>Core Web Vitals</strong> optimization.</li>
+                                <li>Developed frontend workflows for the <strong>Link Tracking</strong> internal tool,
+                                    enabling marketing and operations teams to create, manage, and monitor campaign
+                                    tracking links.</li>
+                            </ul>
+                            <div class="we-timeline__tags">
                                 <span class="we-tag we-tag--next">Next.js</span>
                                 <span class="we-tag we-tag--ts">TypeScript</span>
-                                <span class="we-tag">Javascript</span>
-                                <span class="we-tag">SSR / CSR</span>
-                                <span class="we-tag">SEO</span>
-                                <span class="we-tag">E-commerce</span>
-                                <span class="we-tag">CMS</span>
                                 <span class="we-tag">SCSS</span>
-                                <span class="we-tag">AntD</span>
-                                <span class="we-tag">Tailwind</span>
-                                <span class="we-tag">Axios</span>
-                                <span class="we-tag">Git</span>
-                                <span class="we-tag">Figma</span>
-                                <span class="we-tag">Gsap & Scroll Trigger</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="we-timeline__item">
-                        <div class="we-timeline__dot"></div>
-                        <div class="we-timeline__card">
-                            <div class="we-timeline__card-header">
-                                <div class="we-timeline__icon we-timeline__icon--design">&#127912;</div>
-                                <div>
-                                    <h3 class="we-timeline__role">UI / UX &amp; Responsive Web</h3>
-                                    <p class="we-timeline__company">Cross-device Experiences</p>
-                                </div>
-                            </div>
-                            <ul class="we-timeline__desc">
-                                <li>Translated <strong>Figma</strong> design mockups into pixel-perfect, accessible
-                                    HTML/CSS layouts.</li>
-                                <li>Applied <strong>responsive design principles</strong> with fluid grids, flexbox, and
-                                    CSS Grid to ensure smooth cross-device rendering.</li>
-                                <li>Optimized <strong>Core Web Vitals</strong> — LCP, CLS, and FID — for production
-                                    Next.js applications.</li>
-                                <li>Followed <strong>BEM naming convention</strong> and structured SCSS with variables,
-                                    mixins, and partials for scalable codebases.</li>
-                                <li>Created subtle <strong>micro-animations</strong> and transitions for enhanced user
-                                    experience.</li>
-                            </ul>
-                            <div class="we-timeline__tags">
-                                <span class="we-tag">Responsive Design</span>
-                                <span class="we-tag">BEM</span>
-                                <span class="we-tag">Flexbox</span>
-                                <span class="we-tag">CSS Grid</span>
-                                <span class="we-tag">Figma</span>
-                                <span class="we-tag">Animations</span>
+                                <span class="we-tag">Tailwind CSS</span>
+                                <span class="we-tag">Core Web Vitals</span>
+                                <span class="we-tag">RESTful APIs</span>
                             </div>
                         </div>
                     </div>
@@ -274,39 +387,52 @@
                 </div>
             </div>
 
-            <!-- BACKEND PANEL -->
-            <div class="work-experience__panel" data-panel="backend">
+            <!-- BACKEND & FULL-STACK PANEL -->
+            <div class="work-experience__panel" id="panel-backend" role="tabpanel" aria-labelledby="tab-backend"
+                data-panel="backend">
                 <div class="we-timeline">
 
                     <div class="we-timeline__item">
                         <div class="we-timeline__dot"></div>
                         <div class="we-timeline__card">
                             <div class="we-timeline__card-header">
-                                <div class="we-timeline__icon we-timeline__icon--be">&#9881;</div>
+                                <div class="we-timeline__icon we-timeline__icon--be" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                                    </svg>
+                                </div>
                                 <div>
-                                    <h3 class="we-timeline__role">Backend Developer</h3>
-                                    <p class="we-timeline__company">Personal Projects &middot; .NET Ecosystem</p>
+                                    <h3 class="we-timeline__role">Smart EV Charging Ecosystem (IoT &amp; Cross-platform)
+                                    </h3>
+                                    <p class="we-timeline__company">FullStack Developer &middot; Mar 2026 &ndash; Jun
+                                        2026
+                                    </p>
                                 </div>
                             </div>
                             <ul class="we-timeline__desc">
-                                <li>Built RESTful APIs with <strong>ASP.NET Core</strong> following clean architecture
-                                    patterns.</li>
-                                <li>Integrated <strong>Firebase Cloud Messaging</strong> for real-time push
-                                    notifications on mobile and web.</li>
-                                <li>Implemented <strong>SignalR</strong> for bi-directional real-time communication
-                                    (live status updates, event broadcasting).</li>
-                                <li>Connected IoT devices via <strong>MQTT</strong> protocol for real-time sensor data
-                                    streaming.</li>
-                                <li>Designed and managed relational databases, and worked with <strong>Entity Framework
-                                        Core</strong>.</li>
+                                <li>Designed and built an IoT-integrated EV charging platform spanning an Admin CMS web
+                                    app, a cross-platform <strong>React Native</strong> mobile app, and an
+                                    <strong>ASP.NET Core (.NET 10)</strong> backend.
+                                </li>
+                                <li>Implemented bi-directional real-time charging monitoring and remote control by
+                                    bridging <strong>ESP32</strong> hardware over <strong>MQTT</strong> with
+                                    <strong>SignalR</strong> hubs.
+                                </li>
+                                <li>Modeled relational schemas with <strong>PostgreSQL</strong> and <strong>Entity
+                                        Framework Core</strong> to support station management, charging sessions, and
+                                    financial reporting.</li>
                             </ul>
                             <div class="we-timeline__tags">
-                                <span class="we-tag we-tag--dotnet">.NET Core</span>
-                                <span class="we-tag">REST API</span>
-                                <span class="we-tag">SignalR</span>
-                                <span class="we-tag">MQTT</span>
-                                <span class="we-tag">Firebase</span>
+                                <span class="we-tag we-tag--dotnet">ASP.NET Core (.NET 10)</span>
+                                <span class="we-tag we-tag--react">React</span>
+                                <span class="we-tag we-tag--react">React Native</span>
+                                <span class="we-tag we-tag--ts">TypeScript</span>
+                                <span class="we-tag">PostgreSQL</span>
                                 <span class="we-tag">EF Core</span>
+                                <span class="we-tag">MQTT</span>
+                                <span class="we-tag">SignalR</span>
+                                <span class="we-tag">ESP32</span>
                             </div>
                         </div>
                     </div>
@@ -314,141 +440,572 @@
                 </div>
             </div>
         </section>
+
+        <!-- FEATURED PROJECTS -->
         <section id="projects" class="projects container-section padding-section">
-            <h2 class="projects__title">Projects</h2>
-            <p class="projects__desciption">A selection of projects showcasing my skills in building responsive and
-                user-friendly web applications. Each project reflects my experience with modern technologies and my
-                ability to turn ideas into functional, high-quality interfaces.</p>
+            <div class="section-header">
+                <h2 class="projects__title">Featured Projects</h2>
+                <p class="projects__desciption">Selected production platforms and full-stack systems. Expand any card to
+                    inspect the problem, architecture decisions, and technical contributions.</p>
+            </div>
+
             <div class="projects__lists">
-                <div class="projects-item">
-                    <div class="projects-wrapper">
-                        <img src="./assets/images/mebisoft.png" alt="">
-                        <div class="badge-featured">Featured</div>
+                <article class="projects-item">
+                    <div class="projects-wrapper projects-wrapper--saas">
+                        <div class="projects-wrapper__saas-banner">
+                            <span class="projects-wrapper__saas-kicker">B2B ENTERPRISE PLATFORM</span>
+                            <span class="projects-wrapper__saas-title">Multi-Tenant SaaS</span>
+                        </div>
+                        <div class="badge-featured">Production &middot; Company</div>
                     </div>
                     <div class="projects-content">
                         <div class="tech-tags">
-                            <span>HTML</span>
+                            <span>Next.js 16</span>
+                            <span>React 19</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind v4</span>
+                            <span>Radix UI</span>
+                            <span>TanStack Query</span>
+                        </div>
+                        <h3 class="projects-title">Multi-Tenant B2B SaaS Portal</h3>
+                        <p class="projects-desc">
+                            Multi-tenant enterprise operations platform (IoT devices, inventory, farms/zones, cost &amp;
+                            task management) paired with a Platform Console for system-wide administration.
+                        </p>
+                        <button class="project-dropdown__toggle" type="button" aria-expanded="false"
+                            aria-controls="project-detail-1">
+                            <span class="project-dropdown__label">View Case Study</span>
+                            <svg class="project-dropdown__chevron" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="project-dropdown__panel" id="project-detail-1">
+                            <div class="project-dropdown__inner">
+                                <h4 class="project-dropdown__heading">Problem</h4>
+                                <p class="project-dropdown__text">Enterprise tenants and platform admins needed isolated
+                                    operations workflows, granular role/permission control, and reload-safe data tables
+                                    without compromising type safety.</p>
+                                <h4 class="project-dropdown__heading">Architecture &amp; Contributions</h4>
+                                <ul class="project-dropdown__list">
+                                    <li>Built tenant lifecycle flows (create/edit, activate, suspend, close,
+                                        subscriptions, audit logs) with guarded transitions and unsaved-changes
+                                        navigation warnings.</li>
+                                    <li>Implemented Dynamic RBAC (Role &amp; Policy CRUD), domain-grouped policy
+                                        selection, per-member overrides, and policy-driven sidebar navigation.</li>
+                                    <li>Standardized forms via React Hook Form + Zod and synced search, filters,
+                                        pagination, and tabs to URL query params.</li>
+                                </ul>
+                                <h4 class="project-dropdown__heading">Outcome</h4>
+                                <p class="project-dropdown__text">Delivered bilingual (VI/EN via <code>next-intl</code>)
+                                    production modules with strict TypeScript (zero <code>any</code>) and clean
+                                    lint/typecheck builds.</p>
+                            </div>
+                        </div>
+                        <div class="projects-footer">
+                            <div class="projects-role">Frontend Developer &middot; Nov 2025 &ndash; Dec 2026</div>
+                            <div class="projects-links">
+                                <span class="projects-link--muted">Internal Portal</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects-item">
+                    <div class="projects-wrapper">
+                        <img src="./assets/images/mebieco-opt.jpg" alt="Mebieco E-Commerce storefront and CMS"
+                            width="1000" height="565" loading="lazy" decoding="async">
+                        <div class="badge-featured">Production &middot; Company</div>
+                    </div>
+                    <div class="projects-content">
+                        <div class="tech-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Ant Design</span>
+                            <span>TanStack Query</span>
+                        </div>
+                        <h3 class="projects-title">Mebieco &mdash; E-Commerce &amp; CMS</h3>
+                        <p class="projects-desc">
+                            Production e-commerce storefront and Admin CMS engineered for fast organic discovery, clean
+                            product browsing, and streamlined order &amp; inventory management.
+                        </p>
+                        <button class="project-dropdown__toggle" type="button" aria-expanded="false"
+                            aria-controls="project-detail-2">
+                            <span class="project-dropdown__label">View Case Study</span>
+                            <svg class="project-dropdown__chevron" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="project-dropdown__panel" id="project-detail-2">
+                            <div class="project-dropdown__inner">
+                                <h4 class="project-dropdown__heading">Problem</h4>
+                                <p class="project-dropdown__text">Required fast initial load and search-engine
+                                    crawlability on the storefront alongside responsive CRUD workflows in the Admin CMS.
+                                </p>
+                                <h4 class="project-dropdown__heading">Architecture &amp; Contributions</h4>
+                                <ul class="project-dropdown__list">
+                                    <li>Implemented SSR, semantic HTML, lazy-loaded homepage sections, and technical SEO
+                                        metadata.</li>
+                                    <li>Built reusable storefront and CMS UI components using Tailwind CSS and Ant
+                                        Design.</li>
+                                    <li>Optimized API pagination and client-side caching with TanStack Query to minimize
+                                        redundant fetches.</li>
+                                </ul>
+                                <h4 class="project-dropdown__heading">Outcome</h4>
+                                <p class="project-dropdown__text">Shipped and maintained live at <code>mebieco.vn</code>
+                                    for customer shopping and internal operations.</p>
+                            </div>
+                        </div>
+                        <div class="projects-footer">
+                            <div class="projects-role">Frontend Developer</div>
+                            <div class="projects-links">
+                                <a class="projects-link--live" target="_blank" rel="noopener noreferrer"
+                                    href="https://mebieco.vn/" aria-label="Open Mebieco live site">Live Site &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects-item">
+                    <div class="projects-wrapper">
+                        <img src="./assets/images/mebifarm-opt.jpg" alt="MebiFarm agriculture e-commerce platform"
+                            width="1000" height="567" loading="lazy" decoding="async">
+                        <div class="badge-featured">Production &middot; Company</div>
+                    </div>
+                    <div class="projects-content">
+                        <div class="tech-tags">
+                            <span>Next.js</span>
+                            <span>ReactJS</span>
+                            <span>Tailwind CSS</span>
+                            <span>Redux Toolkit</span>
+                            <span>FCM</span>
+                        </div>
+                        <h3 class="projects-title">MebiFarm &mdash; E-Commerce &amp; CMS</h3>
+                        <p class="projects-desc">
+                            High-tech agriculture platform specialising in clean eggs &amp; produce with supply-chain
+                            transparency, loyalty memberships, and partner workflows.
+                        </p>
+                        <button class="project-dropdown__toggle" type="button" aria-expanded="false"
+                            aria-controls="project-detail-3">
+                            <span class="project-dropdown__label">View Case Study</span>
+                            <svg class="project-dropdown__chevron" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="project-dropdown__panel" id="project-detail-3">
+                            <div class="project-dropdown__inner">
+                                <h4 class="project-dropdown__heading">Problem</h4>
+                                <p class="project-dropdown__text">Complex promotional cart rules, loyalty tiers, and
+                                    real-time order notifications required reliable client state and push routing.</p>
+                                <h4 class="project-dropdown__heading">Architecture &amp; Contributions</h4>
+                                <ul class="project-dropdown__list">
+                                    <li>Developed cart, checkout, promotion gift handling, loyalty membership, and
+                                        partner registration flows.</li>
+                                    <li>Integrated RESTful APIs with Redux Toolkit and TanStack Query for predictable
+                                        cart and catalog synchronization.</li>
+                                    <li>Configured Firebase Cloud Messaging (FCM) service workers to prevent duplicate
+                                        notifications and handle deeplink navigation.</li>
+                                </ul>
+                                <h4 class="project-dropdown__heading">Outcome</h4>
+                                <p class="project-dropdown__text">Live in production at <code>mebifarm.vn</code> serving
+                                    retail customers and partners.</p>
+                            </div>
+                        </div>
+                        <div class="projects-footer">
+                            <div class="projects-role">Frontend Developer</div>
+                            <div class="projects-links">
+                                <a class="projects-link--live" target="_blank" rel="noopener noreferrer"
+                                    href="https://mebifarm.vn/" aria-label="Open MebiFarm live site">Live Site
+                                    &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects-item">
+                    <div class="projects-wrapper">
+                        <img src="./assets/images/mebisoft-opt.jpg" alt="Mebisoft corporate website" width="1000"
+                            height="477" loading="lazy" decoding="async">
+                        <div class="badge-featured">Production &middot; Company</div>
+                    </div>
+                    <div class="projects-content">
+                        <div class="tech-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
                             <span>SCSS</span>
-                            <span>JavaScript</span>
+                            <span>Tailwind CSS</span>
                         </div>
-                        <h2 class="projects-title">Mebisoft</h2>
+                        <h3 class="projects-title">Mebisoft Corporate &amp; Link Tracking</h3>
                         <p class="projects-desc">
-                            Mebisoft is a modern business website providing digital solutions, featuring a clean
-                            interface, responsive design, and optimized user experience.
+                            Corporate digital-solutions website and internal Link Tracking tool enabling marketing and
+                            operations teams to create and monitor campaign links.
                         </p>
+                        <button class="project-dropdown__toggle" type="button" aria-expanded="false"
+                            aria-controls="project-detail-4">
+                            <span class="project-dropdown__label">View Case Study</span>
+                            <svg class="project-dropdown__chevron" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="project-dropdown__panel" id="project-detail-4">
+                            <div class="project-dropdown__inner">
+                                <h4 class="project-dropdown__heading">Problem</h4>
+                                <p class="project-dropdown__text">The corporate site needed smooth visual polish without
+                                    hurting Core Web Vitals, while marketing needed a self-serve campaign link tool.</p>
+                                <h4 class="project-dropdown__heading">Architecture &amp; Contributions</h4>
+                                <ul class="project-dropdown__list">
+                                    <li>Built and maintained responsive corporate pages with smooth CSS/JS animations
+                                        and
+                                        Core Web Vitals optimization.</li>
+                                    <li>Developed frontend workflows for the Link Tracking tool to create, manage, and
+                                        monitor campaign tracking links.</li>
+                                </ul>
+                                <h4 class="project-dropdown__heading">Outcome</h4>
+                                <p class="project-dropdown__text">Deployed live at <code>mebisoft.com</code> alongside
+                                    internal marketing operations tooling.</p>
+                            </div>
+                        </div>
                         <div class="projects-footer">
-                            <div class="projects-role">Role: Sublead Frontend</div>
-
+                            <div class="projects-role">Frontend Developer</div>
                             <div class="projects-links">
-                                <a target="_blank" href="https://mebisoft.com/">Live</a>
+                                <a class="projects-link--live" target="_blank" rel="noopener noreferrer"
+                                    href="https://mebisoft.com/" aria-label="Open Mebisoft live site">Live Site
+                                    &#8599;</a>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="projects-item">
-                    <div class="projects-wrapper">
-                        <img src="./assets/images/mebieco.png" alt="">
-                        <div class="badge-featured">Featured</div>
-                    </div>
-                    <div class="projects-content">
-                        <div class="tech-tags">
-                            <span>NextJs</span>
-                            <span>Taiwind Css</span>
-                            <span>Antd</span>
-                        </div>
-                        <h2 class="projects-title">Mebieco</h2>
-                        <p class="projects-desc">
-                            A modern e-commerce website providing a seamless shopping experience with a clean interface,
-                            responsive design, and optimized performance.
-                        </p>
-                        <div class="projects-footer">
-                            <div class="projects-role">Role: Frontend Developer</div>
+                </article>
 
-                            <div class="projects-links">
-                                <a target="_blank" href="https://mebieco.vn/">Live</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="projects-item">
+                <article class="projects-item">
                     <div class="projects-wrapper">
-                        <img src="./assets/images/mebifarm.png" alt="">
-                        <div class="badge-featured">Featured</div>
+                        <img src="./assets/images/charging-system-opt.jpg"
+                            alt="Smart EV Charging Ecosystem dashboard and hardware" width="1000" height="545"
+                            loading="lazy" decoding="async">
+                        <div class="badge-featured">Capstone &middot; Full-Stack</div>
                     </div>
                     <div class="projects-content">
                         <div class="tech-tags">
-                            <span>NextJs</span>
-                            <span>Taiwind Css</span>
-                        </div>
-                        <h2 class="projects-title">Mebi Farm</h2>
-                        <p class="projects-desc">
-                            High-tech agriculture platform specialising in clean eggs &amp; premium produce. Built on a
-                            closed-loop Japanese-standard farming model with full supply-chain transparency and a
-                            sustainable, circular agriculture vision.
-                        </p>
-                        <div class="projects-footer">
-                            <div class="projects-role">Role: Frontend Developer</div>
-
-                            <div class="projects-links">
-                                <a target="_blank" href="https://mebifarm.vn/">Live</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="projects-item">
-                    <div class="projects-wrapper">
-                        <img src="./assets/images/charing-system.png" alt="">
-                        <div class="badge-featured">Doing</div>
-                    </div>
-                    <div class="projects-content">
-                        <div class="tech-tags">
-                            <span>NextJs</span>
+                            <span>ASP.NET Core (.NET 10)</span>
+                            <span>React</span>
                             <span>React Native</span>
-                            <span>Taiwind Css</span>
-                            <!-- <span>ASP.NET core</span> -->
+                            <span>MQTT</span>
+                            <span>SignalR</span>
+                            <span>ESP32</span>
                         </div>
-                        <h2 class="projects-title">Charging System</h2>
+                        <h3 class="projects-title">Smart EV Charging Ecosystem (IoT)</h3>
                         <p class="projects-desc">
-                            The Smart EV Charging system is an advanced IoT-integrated ecosystem designed to streamline
-                            the electric vehicle charging experience. It bridges the gap between hardware control,
-                            backend management, and a user-centric mobile interface to provide a secure, efficient, and
-                            intelligent charging infrastructure.
+                            End-to-end IoT EV charging platform bridging ESP32 hardware control, ASP.NET Core backend
+                            services, a web Admin CMS, and a React Native mobile app.
                         </p>
+                        <button class="project-dropdown__toggle" type="button" aria-expanded="false"
+                            aria-controls="project-detail-5">
+                            <span class="project-dropdown__label">View Case Study</span>
+                            <svg class="project-dropdown__chevron" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="project-dropdown__panel" id="project-detail-5">
+                            <div class="project-dropdown__inner">
+                                <h4 class="project-dropdown__heading">Problem</h4>
+                                <p class="project-dropdown__text">Synchronizing real-time telemetry and remote
+                                    start/stop
+                                    commands reliably between embedded hardware, mobile clients, and an admin console.
+                                </p>
+                                <h4 class="project-dropdown__heading">Architecture &amp; Contributions</h4>
+                                <ul class="project-dropdown__list">
+                                    <li>Architected the full-stack ecosystem across React web CMS, React Native mobile
+                                        app, and ASP.NET Core (.NET 10) APIs.</li>
+                                    <li>Integrated ESP32 devices over MQTT and streamed live session updates to clients
+                                        via SignalR.</li>
+                                    <li>Built station management, active session monitoring, and financial dashboard
+                                        views backed by PostgreSQL &amp; Entity Framework Core.</li>
+                                </ul>
+                                <h4 class="project-dropdown__heading">Outcome</h4>
+                                <p class="project-dropdown__text">Completed end-to-end university capstone (Mar &ndash;
+                                    Jun 2026) demonstrating full-stack and IoT system integration.</p>
+                            </div>
+                        </div>
                         <div class="projects-footer">
-                            <div class="projects-role">My project</div>
-
+                            <div class="projects-role">FullStack Developer &middot; Mar &ndash; Jun 2026</div>
                             <div class="projects-links">
-                                <a> No Live</a>
+                                <span class="projects-link--muted">Capstone Project</span>
                             </div>
                         </div>
                     </div>
-                </div>
-
+                </article>
             </div>
         </section>
 
+        <!-- TECHNICAL ARSENAL -->
+        <section id="technical-skills" class="technical-skills container-section padding-section">
+            <div class="technical-skill">
+                <div class="technical-skill__header">
+                    <div>
+                        <h2 class="technical-skill__title">Technical Arsenal</h2>
+                        <p class="technical-skill__subtitle">Separated by production daily stack and full-stack / IoT
+                            experience. Switch to 3D Sphere for interactive exploration.</p>
+                    </div>
+                    <div class="skill-view-toggle" role="group" aria-label="Technical skills view mode">
+                        <button class="skill-view-btn active" type="button" data-view="grid" aria-pressed="true">Grid
+                            View</button>
+                        <button class="skill-view-btn" type="button" data-view="sphere" aria-pressed="false">3D
+                            Sphere</button>
+                    </div>
+                </div>
 
+                <div class="skill-filters" role="group" aria-label="Filter skills by category">
+                    <button class="skill-filter-btn active" type="button" data-filter="all"
+                        aria-pressed="true">All</button>
+                    <button class="skill-filter-btn" type="button" data-filter="core" aria-pressed="false">Core &amp;
+                        Languages</button>
+                    <button class="skill-filter-btn" type="button" data-filter="state" aria-pressed="false">State &amp;
+                        Data</button>
+                    <button class="skill-filter-btn" type="button" data-filter="ui" aria-pressed="false">UI &amp;
+                        Viz</button>
+                    <button class="skill-filter-btn" type="button" data-filter="arch"
+                        aria-pressed="false">Architecture</button>
+                    <button class="skill-filter-btn" type="button" data-filter="fullstack"
+                        aria-pressed="false">Full-Stack &amp; IoT</button>
+                </div>
+
+                <div id="skill-sphere-stage" class="skill-sphere-stage is-hidden">
+                    <div class="skill-sphere__halo" aria-hidden="true"></div>
+                    <div class="skill-sphere__ring skill-sphere__ring--1" aria-hidden="true"></div>
+                    <div class="skill-sphere__ring skill-sphere__ring--2" aria-hidden="true"></div>
+                    <div id="skill-sphere-cloud" class="skill-sphere__cloud"></div>
+                    <div id="skill-sphere-hud" class="skill-sphere__hud">Drag to spin &middot; Hover to inspect</div>
+                </div>
+
+                <div class="technical-skill__list">
+                    <div class="technical-skill__group" data-category="core">
+                        <p class="technical-skill__group-label">Core &amp; Languages <span
+                                class="technical-skill__tier">Production</span></p>
+                        <div class="technical-skill__item-group">
+                            <p class="technical-skill__item">JavaScript (ES6+)</p>
+                            <p class="technical-skill__item">TypeScript (Strict)</p>
+                            <p class="technical-skill__item">HTML5</p>
+                            <p class="technical-skill__item">CSS3</p>
+                            <p class="technical-skill__item">SCSS</p>
+                            <p class="technical-skill__item">React 19 / ReactJS</p>
+                            <p class="technical-skill__item">Next.js 16 (App Router)</p>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="technical-skill__group" data-category="state">
+                        <p class="technical-skill__group-label">State, Forms &amp; Data <span
+                                class="technical-skill__tier">Production</span></p>
+                        <div class="technical-skill__item-group">
+                            <p class="technical-skill__item">TanStack Query v5</p>
+                            <p class="technical-skill__item">Redux Toolkit</p>
+                            <p class="technical-skill__item">React Hook Form</p>
+                            <p class="technical-skill__item">Zod</p>
+                            <p class="technical-skill__item">RESTful APIs</p>
+                            <p class="technical-skill__item">Axios</p>
+                            <p class="technical-skill__item">URL-Synced State</p>
+                        </div>
+                    </div>
+                    <div class="divider--short"></div>
+                    <div class="technical-skill__group" data-category="ui">
+                        <p class="technical-skill__group-label">UI, Styling &amp; Visualization <span
+                                class="technical-skill__tier">Production</span></p>
+                        <div class="technical-skill__item-group">
+                            <p class="technical-skill__item">Tailwind CSS v4</p>
+                            <p class="technical-skill__item">Radix UI</p>
+                            <p class="technical-skill__item">Ant Design</p>
+                            <p class="technical-skill__item">ApexCharts</p>
+                            <p class="technical-skill__item">Leaflet</p>
+                            <p class="technical-skill__item">Responsive Design</p>
+                            <p class="technical-skill__item">GSAP &amp; ScrollTrigger</p>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="technical-skill__group" data-category="arch">
+                        <p class="technical-skill__group-label">Architecture &amp; Product Engineering <span
+                                class="technical-skill__tier">Production</span></p>
+                        <div class="technical-skill__item-group">
+                            <p class="technical-skill__item">Multi-Tenant SaaS</p>
+                            <p class="technical-skill__item">Dynamic RBAC &amp; Policy UI</p>
+                            <p class="technical-skill__item">SSR / CSR</p>
+                            <p class="technical-skill__item">Technical SEO</p>
+                            <p class="technical-skill__item">Core Web Vitals</p>
+                            <p class="technical-skill__item">i18n (next-intl)</p>
+                            <p class="technical-skill__item">FCM Push &amp; Deeplinks</p>
+                        </div>
+                    </div>
+                    <div class="divider--short"></div>
+                    <div class="technical-skill__group" data-category="fullstack">
+                        <p class="technical-skill__group-label">Full-Stack, IoT &amp; Dev Tools <span
+                                class="technical-skill__tier technical-skill__tier--secondary">Capstone &amp;
+                                Tooling</span></p>
+                        <div class="technical-skill__item-group">
+                            <p class="technical-skill__item">React Native</p>
+                            <p class="technical-skill__item">ASP.NET Core (.NET 10)</p>
+                            <p class="technical-skill__item">Entity Framework Core</p>
+                            <p class="technical-skill__item">PostgreSQL</p>
+                            <p class="technical-skill__item">SignalR</p>
+                            <p class="technical-skill__item">MQTT</p>
+                            <p class="technical-skill__item">ESP32</p>
+                            <p class="technical-skill__item">Docker</p>
+                            <p class="technical-skill__item">Git / GitHub / GitLab</p>
+                            <p class="technical-skill__item">Figma</p>
+                            <p class="technical-skill__item">Postman</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT & EDUCATION -->
+        <section id="about" class="about-section container-section padding-section">
+            <div class="about-grid">
+                <div class="about-card">
+                    <h2 class="about-card__title">About Me</h2>
+                    <p class="about-card__text">
+                        I'm a Software Engineering graduate from HUTECH (GPA 3.48/4.0) specializing in Frontend
+                        Architecture with React and Next.js. At Mebisoft, I've worked across both customer-facing
+                        e-commerce platforms and multi-tenant B2B SaaS consoles&mdash;focusing on predictable state
+                        management, strict TypeScript safety, and accessible UI systems.
+                    </p>
+                    <p class="about-card__text">
+                        Beyond the frontend, I enjoy building end-to-end systems with ASP.NET Core, PostgreSQL, and
+                        real-time protocols like SignalR and MQTT, aiming to grow into a well-rounded Full-Stack
+                        Engineer.
+                    </p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-card__header">
+                        <span class="edu-card__kicker">EDUCATION</span>
+                        <span class="edu-card__gpa">GPA 3.48 / 4.0</span>
+                    </div>
+                    <h3 class="edu-card__school">Ho Chi Minh City University of Technology (HUTECH)</h3>
+                    <p class="edu-card__meta">Engineer of Information Technology &middot; 2022 &ndash; 2026</p>
+                    <div class="edu-card__awards">
+                        <h4 class="edu-card__sub">Certifications &amp; Awards</h4>
+                        <ul>
+                            <li>B1 English Certification &mdash; 2025 (85)</li>
+                            <li>Top 7 &mdash; HUTECH My First Website (2024)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section container-section padding-section">
+            <div class="contact-card">
+                <p class="contact-card__eyebrow">CONTACT</p>
+                <h2 class="contact-card__title">Let's build something reliable together.</h2>
+                <p class="contact-card__subtitle">
+                    I'm open to Frontend Engineer and Junior/Mid Full-Stack opportunities (React, Next.js, TypeScript,
+                    .NET). Feel free to reach out directly.
+                </p>
+                <div class="contact-card__actions">
+                    <a class="btn-primary" href="mailto:trunghai4404@gmail.com">Send Email</a>
+                    <button class="btn-secondary" id="copy-email-btn" type="button"
+                        data-email="trunghai4404@gmail.com">Copy Email</button>
+                    <a class="btn-secondary" href="./assets/cv/LeHongTrungHai_FrontendDeveloper.pdf" target="_blank"
+                        rel="noopener noreferrer">Download CV (PDF)</a>
+                </div>
+                <div class="contact-card__meta">
+                    <a href="mailto:trunghai4404@gmail.com">trunghai4404@gmail.com</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <a href="tel:+84978408325">+84 978 408 325</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <a href="https://github.com/trunghai4404-fe" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <a href="https://www.linkedin.com/in/le-hong-trung-hai/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+        </section>
     </main>
+
     <footer class="site-footer">
-        &copy; 2026 Lê Hồng Trung Hải. All rights reserved.
+        <p>&copy; 2026 Lê Hồng Trung Hải. Built with semantic HTML, SCSS &amp; Vanilla JS.</p>
     </footer>
-    <script src="https://unpkg.com/three@0.164.1/build/three.min.js"></script>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="./assets/js/header.js"></script>
     <script type="module" src="./assets/js/threejs.js"></script>
+    <script src="./assets/js/skills-sphere.js"></script>
     <script>
-        // Work Experience tab switcher
+        // Work Experience tab switcher with ARIA + keyboard support
         (function () {
-            var tabs = document.querySelectorAll('.work-experience__tab');
+            var tabs = Array.prototype.slice.call(document.querySelectorAll('.work-experience__tab'));
             var panels = document.querySelectorAll('.work-experience__panel');
-            tabs.forEach(function (tab) {
-                tab.addEventListener('click', function () {
-                    tabs.forEach(function (t) { t.classList.remove('active'); });
-                    panels.forEach(function (p) { p.classList.remove('active'); });
-                    tab.classList.add('active');
-                    var target = tab.getAttribute('data-tab');
-                    document.querySelector('.work-experience__panel[data-panel="' + target + '"]').classList.add('active');
+
+            function activateTab(tab) {
+                var target = tab.getAttribute('data-tab');
+                tabs.forEach(function (t) {
+                    var isMatch = t === tab;
+                    t.classList.toggle('active', isMatch);
+                    t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+                    t.setAttribute('tabindex', isMatch ? '0' : '-1');
                 });
+                panels.forEach(function (p) {
+                    p.classList.toggle('active', p.getAttribute('data-panel') === target);
+                });
+            }
+
+            tabs.forEach(function (tab, index) {
+                tab.addEventListener('click', function () {
+                    activateTab(tab);
+                });
+                tab.addEventListener('keydown', function (e) {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                        var nextIndex = e.key === 'ArrowRight'
+                            ? (index + 1) % tabs.length
+                            : (index - 1 + tabs.length) % tabs.length;
+                        tabs[nextIndex].focus();
+                        activateTab(tabs[nextIndex]);
+                    }
+                });
+            });
+        })();
+
+        // Project details dropdown accordion
+        (function () {
+            var toggles = document.querySelectorAll('.project-dropdown__toggle');
+            toggles.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var card = btn.closest('.projects-item');
+                    if (!card) return;
+                    var isOpen = card.classList.toggle('is-open');
+                    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    var label = btn.querySelector('.project-dropdown__label');
+                    if (label) {
+                        label.textContent = isOpen ? 'Hide Case Study' : 'View Case Study';
+                    }
+                });
+            });
+        })();
+
+        // Copy email 1-click helper
+        (function () {
+            var copyBtn = document.getElementById('copy-email-btn');
+            if (!copyBtn) return;
+            copyBtn.addEventListener('click', function () {
+                var email = copyBtn.getAttribute('data-email');
+                if (!email) return;
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(email).then(function () {
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(function () {
+                            copyBtn.textContent = 'Copy Email';
+                        }, 2000);
+                    });
+                }
             });
         })();
     </script>

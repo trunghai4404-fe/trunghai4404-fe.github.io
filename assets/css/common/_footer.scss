@@ -1,6 +1,82 @@
-.site-footer {
-    align-items: center;
+.contact-section {
+  .contact-card {
+    background: #111114;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 48px 32px;
     text-align: center;
-    color: aliceblue;
-    margin: 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    @include Responsive(MOBILE) {
+      padding: 32px 20px;
+    }
+
+    &__eyebrow {
+      margin: 0;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: #60a5fa;
+      text-transform: uppercase;
+    }
+
+    &__title {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #f4f4f5;
+
+      @include Responsive(MOBILE) {
+        font-size: 24px;
+      }
+    }
+
+    &__subtitle {
+      margin: 0;
+      max-width: 560px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #a1a1aa;
+    }
+
+    &__actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    &__meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+      font-size: 13px;
+      color: #a1a1aa;
+
+      a:hover {
+        color: #f4f4f5;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 24px 16px;
+  text-align: center;
+  color: #71717a;
+  font-size: 13px;
+
+  p {
+    margin: 0;
+  }
 }
